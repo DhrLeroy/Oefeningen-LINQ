@@ -115,4 +115,16 @@ namespace Zonnestelsel___Select__SelectMany__Where
                 System.Globalization.CultureInfo.InvariantCulture);
         }
     }
+
+    public class PlaneetBeperkteInfo
+    {
+        public string Naam { get; set; }
+        public double DiameterKm { get; set; }
+
+        public PlaneetBeperkteInfo(string naam, double diameterKm)
+        {
+            Naam = naam;
+            DiameterKm = diameterKm;
+        }
+    }
 }
